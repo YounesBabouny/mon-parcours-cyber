@@ -1,2 +1,13 @@
 # mon-parcours-cyber
-Mon parcours d'apprentissage en réseautique, Linux et cybersécurité
+Je suis étudiant en réseaux informatiques, en infonuagique et en sécurité informatique.
+Le but de ce dépôt est de partager mes compétences dans la cybersécurité et le hacking.
+
+## Mes objectifs
+- Acquérir des compétences solides en sécurité informatique.
+- Avoir des certificats dans différents domaines informatiques.
+- Partager mes connaissances avec le public.
+
+### Ce que j'apprends en ce moment
+- Windows
+- Réseau informatique / Cisco Packet Tracer
+- Wireshark
