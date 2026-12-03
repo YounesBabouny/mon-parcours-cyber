@@ -1,6 +1,6 @@
 # mon-parcours-cyber
 Je suis étudiant en réseaux informatiques, en infonuagique et en sécurité informatique.
-Le but de ce dépôt est de partager mes compétences dans la cybersécurité et le hacking.
+Le but de ce dépôt est de partager mes compétences dans la cybersécurité et l'ethical hacking (tests d'intrusion légaux).
 
 ## Mes objectifs
 - Acquérir des compétences solides en sécurité informatique.
